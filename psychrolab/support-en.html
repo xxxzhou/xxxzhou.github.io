@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PsychroLab Support</title><style>
+:root{--paper:#f5f2ea;--panel:#fcfaf4;--ink:#22282e;--muted:#5c6368;--blue:#1f4f7a;--orange:#a63e18;--line:rgba(34,40,46,.16)}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+main{max-width:820px;margin:0 auto;padding:40px 22px 64px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.mark{width:44px;height:44px;border-radius:11px;background:var(--blue);display:grid;place-items:center;color:var(--panel);font-weight:700;font-size:17px;letter-spacing:.02em}
+h1{font-size:30px;line-height:1.2;margin:0}h2{font-size:19px;margin:30px 0 8px}p,li{color:var(--ink)}.muted{color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:16px 0}
+a{color:var(--blue)}nav{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0 8px}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+code{background:#ece8dc;padding:1px 5px;border-radius:5px}
+</style></head><body><main>
+<header><div class="mark">P</div><div><h1>PsychroLab Support</h1><div class="muted">English · <a href="support-zh.html">简体中文</a></div></div></header>
+<p>For questions, bug reports, or feedback, email <a href="mailto:mfjt55@163.com">mfjt55@163.com</a>. Include the app version (for example 1.1 (1)), your device and iOS version, and a short description of the steps you took.</p>
+<h2>Getting started</h2>
+<ul><li>Tap the chart, or use the add-point button, to place a state point. Drag a point to move it along its locked relative humidity or humidity ratio.</li><li>Select a point to edit any two independent properties: dry-bulb, wet-bulb, dew point, relative humidity, humidity ratio, enthalpy, specific volume, or vapor pressure.</li><li>Tap <em>Process…</em> on a selected point to add mixing, heating, cooling, a cooling coil, humidification, evaporative cooling, fan heat, or duct heat gain.</li></ul>
+<h2>Frequently asked questions</h2>
+<ul><li><strong>Does the app need an account or internet connection?</strong> No. PsychroLab works offline, has no account, makes no network requests, and does not collect or track data.</li><li><strong>Where are my projects stored?</strong> Projects are saved locally as JSON on this device. Exports only leave the app when you choose to share or save them.</li><li><strong>Why is a process highlighted in red?</strong> Process types are checked for physical consistency (for example, a heating process must raise dry-bulb temperature at constant humidity ratio). Adjust the inlet/outlet points or choose a different process type.</li><li><strong>Why can I not add a point above the saturation curve?</strong> Air states above 100% relative humidity are supersaturated and are not valid psychrometric states; the app rejects them rather than silently clamping the value.</li><li><strong>What does the extended range cover?</strong> Project settings include an opt-in −40…80 °C range for industrial and drying work. Results outside the standard −20…50 °C range remain engineering reference values; verify them against published tables/software and professional judgment.</li><li><strong>How do I switch units?</strong> Use the SI/IP toggle in the top bar. Pressure and altitude can be entered in kPa, psia, atm, inHg, metres, or feet.</li></ul>
+<div class="card"><strong>Engineering reference values.</strong> Calculated from ASHRAE Handbook—Fundamentals (2017), Chapter 1 equations. Not a substitute for published tables/software, local codes, or professional judgment. The app does not perform load calculations, equipment selection, or duct sizing.</div>
+<footer>© 2026 Xin Zhou · <a href="index.html">Home</a> · <a href="privacy-en.html">Privacy Policy</a></footer>
+</main></body></html>
