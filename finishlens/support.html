@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinishLens Support</title>
+<meta name="description" content="FinishLens support: setup, frame-rate notes, import, Pro purchase and contact.">
+<style>
+  :root { color-scheme: light dark; --brick:#b5482f; --cyan:#0e7c86; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.75; background:#f7f3ec; color:#1a120e; }
+  header { background:var(--brick); color:#fff; padding:30px 20px; }
+  header .inner { max-width:800px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header a { color:#fff; text-decoration:none; font-weight:600; }
+  main { max-width:800px; margin:0 auto; padding:26px 20px 50px; }
+  h1 { font-size:1.7rem; margin:.2em 0 .1em; }
+  h2 { font-size:1.25rem; margin-top:1.9em; border-bottom:1px solid rgba(128,110,95,.25); padding-bottom:.25em; }
+  h3 { font-size:1.05rem; margin-top:1.4em; }
+  .meta { color:#6f665f; font-size:.92rem; }
+  .lang { margin:26px 0 6px; padding:12px 16px; border-left:4px solid var(--cyan); background:rgba(14,124,134,.08); border-radius:4px; }
+  .note { border-left:4px solid var(--brick); padding:10px 14px; background:rgba(181,72,47,.08); border-radius:4px; }
+  ol, ul { padding-left:1.4em; }
+  code { font-size:.92em; }
+  footer { max-width:800px; margin:0 auto; padding:0 20px 40px; color:#6f665f; font-size:.9rem; }
+  a { color:#085e66; }
+  @media (prefers-color-scheme: dark) {
+    body { background:#14110f; color:#f2ece4; }
+    .meta, footer { color:#9c9088; }
+    a { color:#65cfd8; }
+    header a { color:#fff; }
+  }
+</style>
+</head>
+<body>
+<header><div class="inner"><a href="/finishlens/">← FinishLens</a><a href="/finishlens/privacy.html">Privacy</a></div></header>
+<main>
+<h1>FinishLens Support</h1>
+<p class="meta">Contact: <a href="mailto:mfjt55@163.com">mfjt55@163.com</a> · We usually reply within a few business days.</p>
+
+<div class="lang"><strong>English</strong></div>
+<h2>Quick start</h2>
+<ol>
+  <li>Mount the iPhone or iPad on a tripod at the side of the track, looking straight across the finish line.</li>
+  <li>On the camera screen, choose the event/distance and start mode. Drag the vertical finish line onto the physical finish line; use <em>Calibrate</em> for fine position and tilt.</li>
+  <li>Tap the record button. Recording runs up to 60 seconds. For the sound trigger, the app gently clamps exposure, focus, and white balance while recording.</li>
+  <li>After recording, the finish strip opens. Pinch/zoom with the slider, tap the strip at each runner's chest crossing to add a mark, then edit lane/name with ±1/±10 frame buttons. Use <em>Check video frame</em> to verify a mark against the original frame.</li>
+  <li>Open <em>Results</em> to see ranks and time differences, adjust the start setting if needed, and export PDF, finish strip PNG, or CSV. <em>New race with these settings</em> carries the event, distance, start mode, and calibration back to the camera.</li>
+</ol>
+
+<h2>Frame rate and 0.01 s display</h2>
+<p>FinishLens selects the best available high-frame-rate format at runtime (240 fps or 120 fps when supported, otherwise 60 fps). Times are displayed to 0.01 s, but the real resolution is limited by the frame rate: 240 fps ≈ 4.17 ms per frame, 120 fps ≈ 8.33 ms per frame, 60 fps ≈ 16.7 ms per frame. When the frame rate is below 120 fps, a notice explains that 0.01 s is display-only. Start synchronization and finish-line alignment also affect overall accuracy. FinishLens is a training and teaching reference timer, not a certified competition timing system; eligibility for competition results is determined by the applicable rules and certified equipment.</p>
+
+<h2>Sound-triggered start and manual start</h2>
+<p>When you select sound-triggered start, FinishLens asks for microphone access and analyzes the recorded audio for a sharp starting signal (starting gun or clap). It compensates for sound travel time over the entered start-to-finish distance (at 20 °C). You can pick another detected signal, nudge it by frames, or switch to manual start in Start settings. If microphone access is denied, manual start remains available. The microphone is not requested when you use manual start.</p>
+
+<h2>Importing a video</h2>
+<p>From the camera menu (or the camera-unavailable screen), choose <em>Import video</em>, then pick an MP4 or MOV clip from Photos or Files. The app reads the file's frame rate, orientation, and duration; clips up to 120 seconds and 36,000 frames are supported. Preview the first frame, align the finish line, and build the strip. Imported clips default to manual start at 0 s so background audio cannot shift the clock; any detected start signals are kept for optional sound-trigger use. A simulator has no camera; video import and saved sessions work there.</p>
+
+<h2>Pro purchase and restore</h2>
+<ul>
+  <li><strong>Free:</strong> up to 4 marks per race, 1 saved session, exports include a watermark, CSV export is locked.</li>
+  <li><strong>Pro (one-time, non-consumable):</strong> unlocks unlimited marks and saved sessions, removes the watermark from PDF and finish-strip exports, and enables CSV export (single session and all sessions). There is no subscription and no auto-renewal. The price shown on the Pro screen comes from the App Store for your region.</li>
+  <li>Purchases are handled by Apple. To restore a previous purchase, tap <em>Restore Purchases</em> on the Pro screen while signed in with the same Apple account.</li>
+  <li>Refund requests are handled by Apple. If a purchase is refunded, Pro features lock again on the next entitlement check.</li>
+</ul>
+
+<h2>Privacy and data</h2>
+<p>FinishLens has no account, no ads, no analytics, no tracking, and no network access. Videos, strips, sessions, and settings stay on your device. Deleting a session removes its video and strip; uninstalling the app removes all app data. See the <a href="/finishlens/privacy.html">Privacy Policy</a> for details.</p>
+
+<h2>Troubleshooting</h2>
+<h3>Camera access was denied</h3>
+<p>Open iOS Settings → FinishLens → Camera and allow access, then return to the app. If camera access is still unavailable, you can import a video from Photos or Files and keep using saved sessions.</p>
+<h3>No starting signal detected</h3>
+<p>Choose a detected signal manually in Start settings, nudge the gun time by frames, or switch to manual start and align the start time with the gun or first movement. Quiet or distant gun sounds may fall below the detection threshold.</p>
+<h3>Recording stopped or a frame-drop notice appeared</h3>
+<p>High-frame-rate recording is demanding. Recording stops automatically at 60 seconds. Before starting, the app checks available storage, battery (works above 20% or while charging), and thermal state. When frames are dropped, timing uses the timestamps of the frames that were actually saved.</p>
+<h3>Export file missing or unable to share</h3>
+<p>Re-open the session and try exporting again. Make sure the session's video and finish-strip files are still on the device; a session imported from another device does not include its media automatically.</p>
+
+<h2>Scope and disclaimer</h2>
+<p class="note">FinishLens is a training and teaching reference timing tool. It is not a certified photo-finish timing system and is not intended for official competition results. Display to 0.01 s depends on device frame rate; start sync and finish-line alignment affect accuracy.</p>
+
+<div class="lang"><strong>中文</strong></div>
+<h1>FinishLens 支持</h1>
+<p class="meta">联系邮箱：<a href="mailto:mfjt55@163.com">mfjt55@163.com</a> · 通常会在几个工作日内回复。</p>
+<h2>快速上手</h2>
+<ol>
+  <li>将 iPhone 或 iPad 固定在三脚架上，放在跑道侧面，镜头正对终点线。</li>
+  <li>在相机页选择项目/距离与起跑方式。把屏幕上的竖直终点线拖到实际终点线上；可用“标定”微调位置与倾斜。</li>
+  <li>点击录制按钮，单次最长 60 秒。录制期间会锁定曝光、对焦与白平衡，使画面保持稳定。</li>
+  <li>录制完成后进入终点照片条：用滑块缩放/拖动，点击每位选手胸口过线处以添加标记，再用 ±1/±10 帧按钮微调，并可编辑道次与姓名。点击“核对视频帧”可与原始视频逐帧核对。</li>
+  <li>进入“成绩”查看名次与差值，必要时调整起跑设置，并导出 PDF、终点照片条 PNG 或 CSV。“按此设置再录一场”会把项目、距离、起跑方式与标定带回相机页。</li>
+</ol>
+<h2>帧率与 0.01 秒显示</h2>
+<p>FinishLens 会在运行时选择可用的最佳高帧率格式（设备支持时优先 240fps 或 120fps，否则 60fps）。成绩显示到 0.01 秒，但实际分辨率受帧率限制：240fps 约 4.17ms/帧，120fps 约 8.33ms/帧，60fps 约 16.7ms/帧。帧率低于 120fps 时会显示“0.01 秒仅作显示”的提示。起跑同步与终点线对齐也会影响整体误差。FinishLens 是训练与教学参考计时工具，不是认证比赛计时系统；是否可用于正式比赛以相关规则和认证设备为准。</p>
+<h2>声音触发与手动开始</h2>
+<p>选择“声音触发”时，App 会申请麦克风权限并分析录制音轨中的尖锐发令声（发令枪声或拍手声），按输入的起点到终点距离（20°C 条件）补偿声音传播时间。可在“起跑设置”中选择其他检测到的信号、按帧微调，或切换为手动开始。拒绝麦克风权限时仍可使用手动开始；选择手动开始时不会申请麦克风权限。</p>
+<h2>导入视频</h2>
+<p>从相机页菜单（或无相机页面）选择“导入视频”，再从相册或文件中选择 MP4/MOV 视频。App 会读取文件帧率、方向与时长；支持最长 120 秒、最多 36,000 帧的片段。预览首帧、对齐终点线后即可生成终点照片条。导入视频默认使用手动开始（起跑时刻为 0 秒），避免背景音频误触发；检测到的发令候选会保留，可在起跑设置中改选声音触发。模拟器没有相机，可用导入视频与已保存场次验证功能。</p>
+<h2>Pro 购买与恢复购买</h2>
+<ul>
+  <li><strong>免费版：</strong>每场最多 4 个标记、可保存 1 个场次，导出带水印，CSV 导出锁定。</li>
+  <li><strong>Pro（一次性买断、非消耗型）：</strong>解锁无限标记与场次，去除 PDF 与终点照片条导出水印，并解锁 CSV 导出（单场与全部场次）。无订阅、不自动续费；Pro 页面显示的价格来自您所在地区的 App Store。</li>
+  <li>付款由 Apple 处理。如需恢复购买，请使用同一 Apple 账号登录后，在 Pro 页面点击“恢复购买”。</li>
+  <li>退款由 Apple 处理。若购买被退款，Pro 权益会在下次校验时重新锁定。</li>
+</ul>
+<h2>隐私与数据</h2>
+<p>FinishLens 无账号、无广告、无统计分析、无追踪、无网络访问。视频、终点照片条、场次与设置只保存在本机。删除场次会删除对应视频与照片条；卸载 App 会删除本机全部 App 数据。详见<a href="/finishlens/privacy.html">隐私政策</a>。</p>
+<h2>常见问题</h2>
+<h3>相机权限被拒绝</h3>
+<p>打开 iOS“设置 → FinishLens → 相机”并允许访问，然后返回 App。若仍无法使用相机，可导入相册或文件中的视频，并查看已保存场次。</p>
+<h3>没有检测到发令声</h3>
+<p>可在“起跑设置”中手动选择检测到的信号、按帧微调，或切换为手动开始并对齐起跑时刻。声音较小或距离较远时可能低于检测阈值。</p>
+<h3>录制中断或出现丢帧提示</h3>
+<p>高帧率录制开销较大，单次录制上限为 60 秒。开始录制前 App 会检查可用存储、电量（高于 20% 或正在充电）与设备温度。若录制中有帧被丢弃，计时以实际保存帧的时间戳为准。</p>
+<h3>导出文件缺失或无法分享</h3>
+<p>请重新打开该场次再次导出，并确认该场次的视频与终点照片条文件仍在本机；从其他设备导入的场次不会自动包含媒体文件。</p>
+<h2>范围与免责声明</h2>
+<p class="note">FinishLens 是训练与教学参考计时工具，不是认证终点摄影计时系统，也不用于正式比赛成绩。0.01 秒显示受设备帧率限制；起跑同步与终点线对齐会影响精度。</p>
+</main>
+<footer>© 2026 Xin Zhou · <a href="/finishlens/">FinishLens</a> · <a href="mailto:mfjt55@163.com">mfjt55@163.com</a></footer>
+</body>
+</html>
